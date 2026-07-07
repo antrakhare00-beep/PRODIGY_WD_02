@@ -2,15 +2,15 @@
 
 A modern and colorful stopwatch web application built using **HTML, CSS, and JavaScript**. This project features a clean user interface with smooth functionality for measuring time accurately.
 
-## ✨ Features
+##  Features
 
-- ▶️ Start the stopwatch
-- ⏸️ Pause the timer
-- 🔄 Reset the stopwatch
-- 📝 Record lap times
-- 🎨 Modern and responsive UI
-- ⚡ Fast and lightweight
-- 📱 Works on desktop and mobile devices
+- Start the stopwatch
+- Pause the timer
+- Reset the stopwatch
+- Record lap times
+- Modern and responsive UI
+- Fast and lightweight
+- Works on desktop and mobile devices
 
 ## 🛠️ Built With
 
